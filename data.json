@@ -1,0 +1,93 @@
+{
+  "profile": {
+    "name": "Naomi Carter Smith",
+    "email": "naomi.carter@example.com",
+    "phone": "(555) 014-2414",
+    "emergency": "Maya Carter · (555) 014-7788",
+    "notificationsOn": false
+  },
+  "payments": [
+    {
+      "date": "Jun 25, 2026",
+      "label": "Rent payment",
+      "amount": "$1,500",
+      "status": "Processing"
+    },
+    {
+      "date": "Jun 25, 2026",
+      "label": "Rent payment",
+      "amount": "$1,450",
+      "status": "Processing"
+    },
+    {
+      "date": "Jun 1, 2026",
+      "label": "June rent",
+      "amount": "$1,450",
+      "status": "Paid"
+    },
+    {
+      "date": "May 1, 2026",
+      "label": "May rent",
+      "amount": "$1,450",
+      "status": "Paid"
+    },
+    {
+      "date": "Apr 1, 2026",
+      "label": "April rent",
+      "amount": "$1,450",
+      "status": "Paid"
+    }
+  ],
+  "maintenance": [
+    {
+      "id": "WO-2026-023",
+      "title": "Test leak",
+      "date": "Jun 25, 2026",
+      "status": "Closed",
+      "priority": "Normal",
+      "details": "Bathroom faucet is leaking"
+    },
+    {
+      "id": "WO-2026-022",
+      "title": "Test leak",
+      "date": "Jun 25, 2026",
+      "status": "Closed",
+      "priority": "Low",
+      "details": ""
+    },
+    {
+      "id": "WO-2026-014",
+      "title": "Kitchen faucet leaking",
+      "date": "Jun 15, 2026",
+      "status": "In Progress",
+      "priority": "Normal"
+    },
+    {
+      "id": "WO-2026-019",
+      "title": "Bedroom AC not cooling",
+      "date": "Jun 21, 2026",
+      "status": "Open",
+      "priority": "Urgent"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Scheduled water shutoff",
+      "date": "Jun 22, 2026",
+      "body": "Water service will pause from 10:00 AM to 12:00 PM for planned repairs.",
+      "unread": true
+    },
+    {
+      "title": "New recycling pickup schedule",
+      "date": "Jun 18, 2026",
+      "body": "Recycling pickup moves to Thursday mornings starting next week.",
+      "unread": false
+    },
+    {
+      "title": "Lobby refresh complete",
+      "date": "Jun 10, 2026",
+      "body": "The lobby refresh is complete. Thank you for your patience.",
+      "unread": false
+    }
+  ]
+}
